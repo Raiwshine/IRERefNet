@@ -51,7 +51,7 @@ python train.py --root datasets/DroneVehicle --model configs/dual_baseline.yaml 
 
 ## 4. 独立评测和预测
 
-以下命令以首次默认训练得到的权重为例。后续同名运行会自动编号，请以实际目录为准。旧版完整模型文件也可通过 `--weights` 加载。只使用可信来源的 `.pt` 文件。
+以下命令以首次默认训练得到的权重为例。后续同名运行会自动编号，请以实际目录为准。完整模型文件也可通过 `--weights` 加载。只使用可信来源的 `.pt` 文件。
 
 ```bash
 python eval.py --root datasets/DroneVehicle --weights runs/train/irerefnet/weights/best.pt --split val --device 0
