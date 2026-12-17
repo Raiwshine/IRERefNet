@@ -6,8 +6,6 @@
 
 IRERefNet predicts one set of oriented boxes from a registered visible and infrared image pair. Separate backbones extract three feature levels. Thermal priors modulate the infrared features, and a gated visible residual contributes at each level before the OBB head.
 
-**Scope.** The default configuration reproduces the archived training entry point with thermal intensity disabled, fixed α and fixed β. The two available refinement checkpoint families are both intensity ablations. The implementation notes identify the differences from the manuscript. This source release contains no datasets, model weights or reported accuracy results.
-
 ## Start here
 
 Use Python 3.10 or later. Install a matching PyTorch and torchvision pair for your device. Run these commands from the repository root in a clean environment.
