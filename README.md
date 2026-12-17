@@ -79,7 +79,7 @@ Supply two images or two matching directories. The two views must have equal dim
 ## Benchmark
 
 ```bash
-python benchmark.py --weights runs/train/irerefnet/weights/best.pt --device 0 --imgsz 640 --warmup 50 --iterations 200
+python benchmark.py -- runs/train/irerefnet//best.pt --device 0 --imgsz 640 --warmup 50 --iterations 200
 ```
 
 Timing covers the model forward pass on synthetic data already on the device. One pair counts as one sample. JSON and CSV files report throughput, batch latency, parameter count and estimated operations. THOP is the default profiler. For the original fvcore counting convention, install `fvcore` separately and pass `--profiler fvcore`. Report the profiler together with the estimate. Neither count covers every operation.
