@@ -2,7 +2,7 @@
 
 **Thermal Prior Refinement and Cross-Modal Fusion for Oriented Object Detection in Aerial RGB–Infrared Imagery**
 
-[中文说明](README.zh-CN.md) · [Implementation and checkpoints](docs/implementation.md) · [Model configuration](configs/irerefnet.yaml)
+[中文说明](README.zh-CN.md) · [Model configuration](configs/irerefnet.yaml)
 
 IRERefNet predicts one set of oriented boxes from a registered visible and infrared image pair. Separate backbones extract three feature levels. Thermal priors modulate the infrared features, and a gated visible residual contributes at each level before the OBB head.
 
