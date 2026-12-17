@@ -1,6 +1,6 @@
 # IRERefNet 使用说明
 
-[English](README.md) · [实现与旧权重说明](docs/implementation.md) · [模型参数](configs/irerefnet.yaml) · [数据路径](configs/dronevehicle.yaml)
+[English](README.md) · [模型参数](configs/irerefnet.yaml) · [数据路径](configs/dronevehicle.yaml)
 
 IRERefNet 使用成对的可见光和红外航拍图像预测车辆旋转框。两条主干分别提取特征，红外先验在 P3、P4、P5 三个尺度调制红外特征，IRCFM 再将可见光残差加入红外分支。两幅图共享一组检测结果。
 
