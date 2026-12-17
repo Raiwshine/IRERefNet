@@ -1,0 +1,10 @@
+# Install torch and torchvision for the target accelerator first.
+torch>=2.1
+torchvision>=0.16
+ultralytics==8.4.21
+ultralytics-thop>=2.0.18
+numpy>=1.23
+opencv-python>=4.6
+Pillow>=9
+PyYAML>=6.0
+# Optional: install fvcore for benchmark.py --profiler fvcore.

@@ -1,0 +1,16 @@
+# Absolute path or relative to this file. The CLI option --root overrides it.
+path: ../datasets/DroneVehicle
+train: visible/images/train
+val: visible/images/val
+test: visible/images/test
+train_ir: infrared/images/train
+val_ir: infrared/images/val
+test_ir: infrared/images/test
+
+channels: 6
+names: [car, truck, bus, van, freight_car]
+
+# Match same-class boxes in pixel space using AABB IoU OR normalized center distance.
+fusion_match_iou_thr: 0.10
+fusion_match_center_thr: 0.05
+fusion_merge_mode: minarearect

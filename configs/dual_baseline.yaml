@@ -1,0 +1,4 @@
+# Two independent backbones with concatenation and 1x1 projection.
+scale: n
+refine: false
+fusion: concat

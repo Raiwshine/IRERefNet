@@ -1,0 +1,33 @@
+# Settings of the training entry point in the source archive.
+# All triples below follow the order P3, P4, P5.
+scale: n
+refine: true
+fusion: ircfm
+
+hmtpm:
+  local_ks: 7
+  bg_ks: 31
+  use_gradient: true
+  use_contrast: true
+  use_residual: true
+  use_intensity: false  # Archived ablation. P5 uses the residual alone.
+
+cpcs:
+  enabled: [true, true, true]   # Bypassed if fewer than two priors remain.
+  eps: [0.3, 0.3, 0.5]
+  k: [3.0, 3.0, 3.0]
+  dynamic_tau: true
+  kappa: [0.3, 0.5, 0.7]
+  tau: [1.0, 1.1, 1.3]        # Used only when dynamic_tau is false.
+  learnable_weights: false
+  auxiliary_intensity: false  # For the historical three-term score at P3/P4.
+  lambda_i: 0.5
+
+r2gaf:
+  alpha: 0.1
+  learnable: false
+
+ircfm:
+  beta: [0.25, 0.25, 0.125]
+  learnable: false
+  use_prior: false             # Optional prior input to the cross-modal gate.
